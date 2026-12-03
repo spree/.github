@@ -1,6 +1,9 @@
 <h1>
   <a href="https://spreecommerce.org">
-    <img src="https://spreecommerce.org/wp-content/themes/spree/images/logo.svg" alt="Spree Commerce open source headless eCommerce platform for B2B, Multi-vendor Marketplace, cross-border eCommerce, multi-tenant eCommerce" width="250" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spree/.github/main/profile/spree-logo-white.svg" />
+      <img src="https://raw.githubusercontent.com/spree/.github/main/profile/spree-logo.svg" alt="Spree Commerce open source headless eCommerce platform for B2B, Multi-vendor Marketplace, cross-border eCommerce, multi-tenant eCommerce" width="250" />
+    </picture>
   </a>
 </h1>
 
